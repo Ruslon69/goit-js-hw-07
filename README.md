@@ -1,24 +1,32 @@
-# JavaScript Homework 07 Template
+# JavaScript 07 - DOM and events
 
-Стартові файли для виконання домашнього завдання №7 курсу JavaScript.
+Individual learning exercises from the GoIT JavaScript course. Category inspection, gallery rendering, live name output, form validation and a background-colour control.
 
-Репозиторій містить готову HTML-розмітку, стилі та підключені JavaScript-файли
-для кожного завдання.
+[Hosted page](https://ruslon69.github.io/goit-js-hw-07/) · [Source code](https://github.com/Ruslon69/goit-js-hw-07)
 
-## Як розпочати роботу
+## What this repository covers
 
-1. Натисни **Use this template**.
-2. Обери **Create a new repository**.
-3. Назви свій репозиторій `goit-js-hw-07`.
-4. Зроби репозиторій публічним.
-5. Склонуй створений репозиторій на комп’ютер.
-6. Відкрий проєкт у редакторі коду.
-7. Виконуй кожне завдання у відповідному JavaScript-файлі.
+Category inspection, gallery rendering, live name output, form validation and a background-colour control.
 
-## Важливо
+## Technologies
 
-- Не змінюй готову HTML-розмітку завдань.
-- Виконуй завдання у файлах `js/task-1.js` — `js/task-5.js`.
-- Додавай стилі відповідно до макетів.
-- Перевіряй, щоб у консолі не було помилок і попереджень.
-- Назва студентського репозиторію має бути `goit-js-hw-07`.
+JavaScript, HTML and CSS.
+
+## Structure
+
+- `js/` - exercise scripts.
+- `index.html` - browser entry point.
+
+## Run locally
+
+Serve the repository folder with a static HTTP server, for example:
+
+```bash
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000` in a browser.
+
+## Learning context
+
+Educational coursework based on GoIT assignments. The repository name is retained so existing homework links remain usable.
